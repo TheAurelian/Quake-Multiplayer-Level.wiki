@@ -1,1 +1,2 @@
-Manifesto here
+# **Manifesto**
+The project I am creating is a multiplayer free-for-all deathmatch level for Quake. The goal of level is to create a central area in which there are many paths and ways to engage in combat therefore making the center of the map chaotic while the edges of the map provide ways to navigate around that central while ensuring that each area has at least two paths leading to it.  Everything is situated around the central area.  I imagine the setting to be almost roman-quake with lots of organized stone.  I want it to feel like the area was built but not using modern building techniques.  I think this will add to the feeling this is by default known to Quake.
