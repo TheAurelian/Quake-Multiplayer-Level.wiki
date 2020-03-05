@@ -1,1 +1,1 @@
-![](file:///C:/Users/lukea/Desktop/IMG_20200305_105409.jpg)
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/IMG_20200305_105409.jpg?raw=true)
