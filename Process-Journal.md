@@ -3,7 +3,7 @@ I wasn't sure exactly what kind of level I wanted to create at first and kind of
 
 # **March 4th, 2020 - Map Update**
 I decided I wanted to create a deathmatch free-for-all map and I wanted it to be fairly small.  It's going to be for 2-4 players ideally.  I knew what I what I wanted to do for the center area; a hall-like room with columns on either side to provide varies points of cover and to block line of sight.  From there things just developed organically radiating outward from that hall.  I wanted to make sure there was no corner or single spot that only had to watch one way along with a desire to create some different levels to the map.  I wanted the center to potentially be very chaotic with many paths leading there while some outer paths lead around the edge as well.  
-[![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/ColumnItems.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
+[![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/IMG_20200305_105409.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 11th, 2020 - Item Spawns**
 One of the challenges I had for the level was trying to decide where to place item spawns.  Since my map is relatively small there weren't a lot of places I could place items without making it feel incredibly overcrowded.  Since it is a small map and the fighting will happen very quickly and often there needed to be a decent amount of weapons and ammo.  I solved this by trying to make the item spawns an extension of the columns and edges of the map.
