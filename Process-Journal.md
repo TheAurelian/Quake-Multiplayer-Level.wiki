@@ -13,3 +13,5 @@ One of the challenges I had for the level was trying to decide where to place it
 # **March 12th, 2020 - Greybox**
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.
 https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
+
+# **March 12th, 2020 - Map Clarification**
