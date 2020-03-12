@@ -7,6 +7,6 @@ I decided I wanted to create a deathmatch free-for-all map and I wanted it to be
 
 # **March 11th, 2020**
 
-# **March 12th, 2020 - Greybox **
+# **March 12th, 2020 - Greybox**
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.
 https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
