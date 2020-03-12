@@ -4,3 +4,9 @@ I wasn't sure exactly what kind of level I wanted to create at first and kind of
 # **March 4th, 2020 - Map Update**
 I decided I wanted to create a deathmatch free-for-all map and I wanted it to be fairly small.  It's going to be for 2-4 players ideally.  I knew what I what I wanted to do for the center area; a hall-like room with columns on either side to provide varies points of cover and to block line of sight.  From there things just developed organically radiating outward from that hall.  I wanted to make sure there was no corner or single spot that only had to watch one way along with a desire to create some different levels to the map.  I wanted the center to potentially be very chaotic with many paths leading there while some outer paths lead around the edge as well.  
 [Map](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
+
+# **March 11th, 2020**
+
+# **March 12th, 2020 - Greybox **
+Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.
+https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
