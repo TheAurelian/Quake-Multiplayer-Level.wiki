@@ -8,6 +8,8 @@ I decided I wanted to create a deathmatch free-for-all map and I wanted it to be
 # **March 11th, 2020 - Item Spawns**
 One of the challenges I had for the level was trying to decide where to place item spawns.  Since my map is relatively small there weren't a lot of places I could place items without making it feel incredibly overcrowded.  Since it is a small map and the fighting will happen very quickly and often there needed to be a decent amount of weapons and ammo.  I solved this by trying to make the item spawns an extension of the columns and edges of the map.
 
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/ColumnItems.jpg?raw=true)
+
 # **March 12th, 2020 - Greybox**
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.
 https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
