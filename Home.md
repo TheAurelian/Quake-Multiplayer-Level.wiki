@@ -1,1 +1,1 @@
-Welcome to the Quake level wiki!
+Welcome to the Column Chaos wiki! A quake multiplayer free-for-all level.
