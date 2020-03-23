@@ -15,3 +15,7 @@ Here is a link to a short video walkthrough of my level's greybox and the ideas 
 https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
 
 # **March 12th, 2020 - Map Clarification**
+
+# **March 15th, 2020 - Play Test**
+
+# **March 23rd, 2020 - Corona Virus Delays**
