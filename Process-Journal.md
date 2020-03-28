@@ -15,6 +15,8 @@ Here is a link to a short video walkthrough of my level's greybox and the ideas 
 https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
 
 # **March 12th, 2020 - Map Clarification**
+After receiving feedback that my map wasn't quite clear on the difference level I went back and added some additional images to address the issue.  
+[![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level1.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 15th, 2020 - Play Test**
 
