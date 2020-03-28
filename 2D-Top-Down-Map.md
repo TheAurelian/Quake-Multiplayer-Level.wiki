@@ -1,4 +1,4 @@
-# **Map**
+# **Original Map**
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/IMG_20200305_105409.jpg?raw=true)
 # **Level Clarification**
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level1.jpg?raw=true)
