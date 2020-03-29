@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=0nGbZJwTyuY&feature=youtu.be
 After receiving feedback that my map wasn't quite clear on the difference level I went back and added some additional images to address the issue.  Here is an example of one of the levels; the rest are below the original on the map wiki.
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level1.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
-# **March 20th, 2020 - Play Test**
+# **March 18th, 2020 - Play Test**
 I had three players for the first test my greybox version of the game and respond to a feedback questionnaire after playing.  I had three different players test the same version later on and respond to the same questionnaire.  The majority of the questionnaire were questions on a rating scale which I made sure to make as clear as possible to avoid any confusion or ambiguity in the answers. I focused on asking questions specifically about the map and the map content.   
 
 # **March 23rd, 2020 - Corona Virus Delays**
