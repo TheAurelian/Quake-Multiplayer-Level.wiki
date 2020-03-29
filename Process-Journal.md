@@ -24,23 +24,14 @@ I had three players for the first test my greybox version of the game and respon
 My Questions included the following:
 1. What place did you get?
 2. What area felt more fun or strategic to go to than others? Please describe.
-
-**3.** Were there any areas that felt less fun or places you tried to avoid? Please describe.
-
-**4.** How difficult was it to learn the map layout? (1 Very Hard, 10 Very Easy) (Rate 1-10)
-
-**5.** How difficult was it to find other players? (1 Very Hard, 10 Very Easy) (Rate 1-10)
-
-**6.** Did you spawn in relative safety or immediately die? (1 Not Safe at All, 10 Very Safe) (Rate 1-10)
-
-**7.** How difficult was it to find new weapons or other valuable pickups? (1 Very Hard, 10 Very Easy) (Rate 1-10)
-
-**8.** Did pickups feel as though they were placed in strategic areas or at random? (1 Randomly Placed, 10 Placed Strategically) (Rate 1-10)
-
-**9.** Did you feel like there was enough ammo on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
-
-**10.** Did you feel like there was enough weapons and weapon variety on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
-
-**11.** Any other comments about the map?
+3. Were there any areas that felt less fun or places you tried to avoid? Please describe.
+4. How difficult was it to learn the map layout? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+5. How difficult was it to find other players? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+6. Did you spawn in relative safety or immediately die? (1 Not Safe at All, 10 Very Safe) (Rate 1-10)
+7. How difficult was it to find new weapons or other valuable pickups? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+8. Did pickups feel as though they were placed in strategic areas or at random? (1 Randomly Placed, 10 Placed Strategically) (Rate 1-10)
+9. Did you feel like there was enough ammo on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
+10. Did you feel like there was enough weapons and weapon variety on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
+11. Any other comments about the map?
 
 # **March 23rd, 2020 - Corona Virus Delays**
