@@ -6,7 +6,7 @@ I decided I wanted to create a deathmatch free-for-all map and I wanted it to be
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/IMG_20200305_105409.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 11th, 2020 - Item Spawns**
-One of the challenges I had for the level was trying to decide where to place item spawns.  Since my map is relatively small there weren't a lot of places I could place items without making it feel incredibly overcrowded.  Since it is a small map and the fighting will happen very quickly and often there needed to be a decent amount of weapons and ammo.  I solved this by trying to make the item spawns an extension of the columns and edges of the map.
+One of the challenges I had for the level was trying to decide where to place item spawns.  Since my map is relatively small there weren't a lot of places I could place items without making it feel incredibly overcrowded.  Since it is a small map and the fighting will happen very quickly and often there needed to be a decent amount of weapons and ammo.  I solved this by trying to make the item spawns as an extension of the columns and edges of the map.
 
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/ColumnItems.jpg?raw=true)
 
