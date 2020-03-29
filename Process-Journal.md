@@ -42,5 +42,7 @@ Unfortunately the Coronavirus has caused some delays with my progress on this le
 The feedback from the 6 play testers; chart is organized from 1 to 10 with 1 being the hardest (not safe at all, not enough, etc) and 10 being the easiest (safe, enough, etc).
 
 # **March 27th, 2020 - Level Changes**
-I made some changes on the second floor in order to open up more paths toward the center of the map.  These changes occur with the red squares.
+Based off the feedback from the questionnaire and the comments from the play testers made I made some tweaks to the map.  Spawn safety was one of the most pressing issues along with comments about the outer hallways and the bottom level.  On the bottom level I reduced the water to only the central area and a step up to show how to get out of the area.  I also added more light to the water area on the bottom level.
+
+I made some changes mainly on the second floor in order to open up more paths toward the center of the map along with provide more cover for the various spawn points.  These changes occur within the red squares.  
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level2bb.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
