@@ -38,6 +38,8 @@ My Questions included the following:
 Unfortunately the Coronavirus has caused some delays with my progress on this level design.  Due to the increasing dangers of the pandemic I was forced to completely move out of my apartment with everything and only a few days notice.  I was able to fully pack everything up and move out completely and drive to another state without incident and have since set up everything and resumed working on my level design.
 
 # **March 27th, 2020 - Player Feedback**
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/PlaytestChart.jpg?raw=true)
+
 
 # **March 27th, 2020 - Level Changes**
 I made some changes on the second floor in order to open up more paths toward the center of the map.  These changes occur with the red squares.
