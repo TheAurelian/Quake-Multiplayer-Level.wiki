@@ -35,7 +35,7 @@ My Questions included the following:
 11. Any other comments about the map?
 
 # **March 23rd, 2020 - Coronavirus Delays**
-Unfortunately the Coronavirus has caused some delays with my progress on this level design.  Due to the increasing dangers of the pandemic I was forced to completely move out of my apartment with everything and only a few days notice.  I was able to fully pack everything up and move out completely and drive to another state without incident and have since reset up everything and resumed working on my level design.
+Unfortunately the Coronavirus has caused some delays with my progress on this level design.  Due to the increasing dangers of the pandemic I was forced to completely move out of my apartment with everything and only a few days notice.  I was able to fully pack everything up and move out completely and drive to another state without incident and have since set up everything and resumed working on my level design.
 
 # **March 27th, 2020 - Player Feedback**
 
