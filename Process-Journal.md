@@ -53,3 +53,5 @@ I added the pillar and weapon spawn to add more cover for the spawns in the side
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/HallwayChange2.jpg?raw=true)
 I made some changes mainly on the second floor in order to open up more paths toward the center of the map along with provide more cover for the various spawn points.  These changes occur within the red squares.  
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level2bb.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
+
+# **March 29th, 2020 - Detailing the Map**
