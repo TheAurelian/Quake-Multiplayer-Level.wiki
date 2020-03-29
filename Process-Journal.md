@@ -19,6 +19,19 @@ After receiving feedback that my map wasn't quite clear on the difference level 
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level1.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 18th, 2020 - Play Test**
-I had three players for the first test my greybox version of the game and respond to a feedback questionnaire after playing.  I had three different players test the same version later on and respond to the same questionnaire.  The majority of the questionnaire were questions on a rating scale which I made sure to make as clear as possible to avoid any confusion or ambiguity in the answers. I focused on asking questions specifically about the map and the map content.   
+I had three players for the first test my greybox version of the game and respond to a feedback questionnaire after playing.  I had three different players test the same version later on and respond to the same questionnaire.  The majority of the questionnaire were questions on a rating scale which I made sure to make as clear as possible to avoid any confusion or ambiguity in the answers. I focused on asking questions specifically about the map and the map content.
+
+My Questions included the following:
+**1.** What place did you get?
+**2.** What area felt more fun or strategic to go to than others? Please describe.
+**3.** Were there any areas that felt less fun or places you tried to avoid? Please describe.
+**4.** How difficult was it to learn the map layout? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+**5.** How difficult was it to find other players? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+**6.** Did you spawn in relative safety or immediately die? (1 Not Safe at All, 10 Very Safe) (Rate 1-10)
+**7.** How difficult was it to find new weapons or other valuable pickups? (1 Very Hard, 10 Very Easy) (Rate 1-10)
+**8.** Did pickups feel as though they were placed in strategic areas or at random? (1 Randomly Placed, 10 Placed Strategically) (Rate 1-10)
+**9.** Did you feel like there was enough ammo on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
+**10.** Did you feel like there was enough weapons and weapon variety on the map? (1 Not Enough, 10 Enough) (Rate 1-10)
+**11.** Any other comments about the map?
 
 # **March 23rd, 2020 - Corona Virus Delays**
