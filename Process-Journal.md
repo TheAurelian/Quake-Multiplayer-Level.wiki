@@ -39,4 +39,6 @@ Unfortunately the Coronavirus has caused some delays with my progress on this le
 
 # **March 27th, 2020 - Player Feedback**
 
-# **March 27th, 2020 - Map Tweaks**
+# **March 27th, 2020 - Level Changes**
+I made some changes on the second floor in order to open up more paths toward the center of the map.  These changes occur with the red squares.
+[![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level2bb.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
