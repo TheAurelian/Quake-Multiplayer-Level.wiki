@@ -22,9 +22,8 @@ After receiving feedback that my map wasn't quite clear on the difference level 
 I had three players for the first test my greybox version of the game and respond to a feedback questionnaire after playing.  I had three different players test the same version later on and respond to the same questionnaire.  The majority of the questionnaire were questions on a rating scale which I made sure to make as clear as possible to avoid any confusion or ambiguity in the answers. I focused on asking questions specifically about the map and the map content.
 
 My Questions included the following:
-**1.** What place did you get?
-
-**2.** What area felt more fun or strategic to go to than others? Please describe.
+1. What place did you get?
+2. What area felt more fun or strategic to go to than others? Please describe.
 
 **3.** Were there any areas that felt less fun or places you tried to avoid? Please describe.
 
