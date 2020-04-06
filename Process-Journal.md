@@ -55,3 +55,8 @@ I made some changes mainly on the second floor in order to open up more paths to
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level2bb.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 29th, 2020 - Detailing the Map**
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Original1.jpg?raw=true)
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New1.jpg?raw=true)
+
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Original2.jpg?raw=true)
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New2.jpg?raw=true)
