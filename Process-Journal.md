@@ -55,8 +55,16 @@ I made some changes mainly on the second floor in order to open up more paths to
 [![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Level2bb.jpg?raw=true)](https://github.com/TheAurelian/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
 # **March 29th, 2020 - Detailing the Map**
+One of the main things I did while updating the map and developing it is to make the columns and add arches to make the layout more realistic in terms of architecture and to make the level more aesthetically pleasing.  
+
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Original1.jpg?raw=true)
+Original greybox
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New1.jpg?raw=true)
+Updated map
 
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Original2.jpg?raw=true)
+Original greybox
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New2.jpg?raw=true)
+Updated map
+
+One of the main problems I faced was making sure that each face on the columns were properly lit.  As you can see in the updated version of the map there are still faces that aren't properly lit at.  This is mainly due to the light source being too close.  However to properly ensure that each face is lit I had to put light sources everywhere making it feel incredibly bright.  I'm attempting to fix this issue by putting a lot of very low power light sources so everything is lit but it isn't too bright. 
