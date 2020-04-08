@@ -61,6 +61,8 @@ One of the main things I did while updating the map and developing it is to make
 Original greybox
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New1.jpg?raw=true)
 Updated map
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Light1.jpg?raw=true)
+Updated lighting
 
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Original2.jpg?raw=true)
 Original greybox
