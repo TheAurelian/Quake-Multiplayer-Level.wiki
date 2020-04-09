@@ -39,6 +39,7 @@ Unfortunately the Coronavirus has caused some delays with my progress on this le
 
 # **March 27th, 2020 - Player Feedback**
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/PlaytestChart.jpg?raw=true)
+
 The feedback from the 6 play testers; chart is organized from 1 to 10 with 1 being the hardest (not safe at all, not enough, etc) and 10 being the easiest (safe, enough, etc).  Based on the feedback I received the level appears to be going in the direction I intended as a close quarters, fast paced match with many paths and nooks and crannies. 
 
 # **March 27th, 2020 - Level Changes**
