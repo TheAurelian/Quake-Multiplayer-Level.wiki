@@ -71,3 +71,6 @@ One of the main problems I faced was making sure that each face on the columns w
 Above is the Original greybox
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New2.jpg?raw=true)
 Above is the Updated map
+
+# **April 14th, 2020 - More Feedback**
+After another round of play testing some of the feedback helped me adjust my map.
