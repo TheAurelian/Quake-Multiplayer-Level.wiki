@@ -82,3 +82,17 @@ I felt like the teleporters were always absent from any kind of feedback and rar
 Above is the original 
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/TeleportB.jpg?raw=true)
 Above is with the stairs added to where the teleporter room used to be
+
+I also decided to add some little ledges on the walls near the stairs leading up from the bottom level to give the walls a bit more depth along with opening up some more paths players could take.
+
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/StairsA.jpg?raw=true)
+Above is the original
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/StairsB.jpg?raw=true)
+Above is with the added ledges
+
+Another issue that came up with stairs is they felt very weird to run up and down for the players.  It wasn't a smooth transition up and down and often going down felt more akin to falling then going down stairs.  I added a ramp with an invisible texture to make it more seamless.
+
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/stairsramp.jpg?raw=true)
+Above is the clip ramp displayed in the editor
+
+# **April 15th, 2020 - Finalizing**
