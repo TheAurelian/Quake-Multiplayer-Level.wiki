@@ -96,3 +96,9 @@ Another issue that came up with stairs is they felt very weird to run up and dow
 Above is the clip ramp displayed in the editor
 
 # **April 15th, 2020 - Finalizing**
+
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/CentralArea.jpg?raw=true)
+
+Lastly to finalize the map I did a few more touch ups in the central hallway before adding textures.  The hardest part of the textures was actually lining up the ceiling textures so they flowed across the entire map.  Most of the ceiling directly connects in one way or another across the map but in the editor are made up of different pieces so lining these textures up had top be done manually.
+
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/Textures.jpg?raw=true)
