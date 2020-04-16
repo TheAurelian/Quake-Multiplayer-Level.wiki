@@ -78,7 +78,7 @@ After another round of play testing some of the feedback helped me adjust my map
 # **April 14th, 2020 - Teleporter to Stairs**
 I felt like the teleporters were always absent from any kind of feedback and rarely getting used so I removed them and took the room they were in and changed it to a hallway and stairs connecting back down to the middle level right next to the stairs up from the bottom level.
 
-![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/TeleporterA.jpg?raw=true)
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/TeleportA.jpg?raw=true)
 Above is the original 
-![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/TeleporterB.jpg?raw=true)
+![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/TeleportB.jpg?raw=true)
 Above is with the stairs added to where the teleporter room used to be
