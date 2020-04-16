@@ -72,5 +72,9 @@ Above is the Original greybox
 ![](https://github.com/TheAurelian/Quake-Multiplayer-Level/blob/master/New2.jpg?raw=true)
 Above is the Updated map
 
-# **April 14th, 2020 - More Feedback**
-After another round of play testing some of the feedback helped me adjust my map.
+# **April 12th, 2020 - More Feedback**
+After another round of play testing some of the feedback helped me adjust my map mainly in regards to items.  Some of the biggest complaints I received about the map centered around items and their spawn locations.  Firstly they felt like there were too weapons too close together.  Secondly they didn't like that I had no health packs on the level despite many avenues of escaping there wasn't much point if they couldn't heal.  Lastly they felt only minimal reasons to go down to the bottom level.  In response to this I removed a couple of weapons and spread them out a bit so each area had only one weapon type available.  Next I moved the grenade launcher ammo down to the bottom level and added health packs as well to encourage players to go to the bottom.  
+
+# **April 14th, 2020 - Teleporter to Stairs**
+I felt like the teleporters were always absent from any kind of feedback and rarely getting used so I removed them and took the room they were in and changed it to a hallway and stairs connecting back down to the middle level right next to the stairs up from the bottom level.
+
